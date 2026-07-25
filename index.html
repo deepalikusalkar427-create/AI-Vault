@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>AI Vault | AI Agency</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #080808;
+      color: white;
+    }
+
+    /* Navigation */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 8%;
+      border-bottom: 1px solid #222;
+    }
+
+    .logo {
+      font-size: 25px;
+      font-weight: bold;
+    }
+
+    .logo span {
+      color: #8b5cf6;
+    }
+
+    nav a {
+      color: #ccc;
+      text-decoration: none;
+      margin-left: 25px;
+    }
+
+    /* Hero */
+    .hero {
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .hero h1 {
+      font-size: 60px;
+      max-width: 850px;
+      margin: auto;
+    }
+
+    .hero h1 span {
+      color: #8b5cf6;
+    }
+
+    .hero p {
+      color: #aaa;
+      font-size: 20px;
+      max-width: 650px;
+      margin: 25px auto;
+      line-height: 1.6;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #7c3aed;
+      color: white;
+      padding: 15px 30px;
+      border-radius: 10px;
+      text-decoration: none;
+      margin-top: 15px;
+    }
+
+    /* Sections */
+    .section {
+      padding: 80px 8%;
+      text-align: center;
+    }
+
+    .section h2 {
+      font-size: 40px;
+      margin-bottom: 40px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #111;
+      border: 1px solid #252525;
+      padding: 30px;
+      border-radius: 15px;
+      text-align: left;
+    }
+
+    .card h3 {
+      color: #a78bfa;
+      margin-bottom: 15px;
+    }
+
+    .card p {
+      color: #999;
+      line-height: 1.6;
+    }
+
+    /* AI Vault */
+    .vault {
+      background: #0e0e0e;
+    }
+
+    /* Contact */
+    .contact {
+      text-align: center;
+    }
+
+    .contact input,
+    .contact textarea {
+      width: 100%;
+      max-width: 600px;
+      padding: 15px;
+      margin: 10px;
+      background: #111;
+      color: white;
+      border: 1px solid #333;
+      border-radius: 8px;
+    }
+
+    .contact textarea {
+      height: 120px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #777;
+      border-top: 1px solid #222;
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 {
+        font-size: 40px;
+      }
+
+      nav a {
+        display: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="logo">AI<span>Vault</span></div>
+
+    <div>
+      <a href="#services">Services</a>
+      <a href="#vault">AI Vault</a>
+      <a href="#process">Process</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+
+  <!-- Hero Section -->
+  <section class="hero">
+
+    <h1>
+      Grow Your Business With
+      <span>AI</span>
+    </h1>
+
+    <p>
+      We help businesses build websites, automate marketing,
+      create AI-powered solutions and grow globally.
+    </p>
+
+    <a href="#services" class="btn">
+      Explore Our Services
+    </a>
+
+  </section>
+
+
+  <!-- Services -->
+  <section class="section" id="services">
+
+    <h2>Our AI Services</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <h3>🤖 AI Websites</h3>
+
+        <p>
+          We create modern websites and digital experiences
+          for businesses using AI-powered technology.
+        </p>
+      </div>
+
+
+      <div class="card">
+        <h3>📢 AI Advertising</h3>
+
+        <p>
+          Create advertising ideas, campaigns and marketing
+          content with AI-assisted workflows.
+        </p>
+      </div>
+
+
+      <div class="card">
+        <h3>⚡ Automation</h3>
+
+        <p>
+          Automate repetitive business tasks and improve
+          productivity with smart workflows.
+        </p>
+      </div>
+
+
+      <div class="card">
+        <h3>📈 AI Marketing</h3>
+
+        <p>
+          Help businesses create content and develop
+          digital marketing strategies.
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- AI Vault -->
+  <section class="section vault" id="vault">
+
+    <h2>🔐 AI Vault</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <h3>🧠 AI Prompts</h3>
+
+        <p>
+          Store useful AI prompts for business,
+          marketing and content creation.
+        </p>
+      </div>
+
+
+      <div class="card">
+        <h3>🛠️ AI Tools</h3>
+
+        <p>
+          Organize your favorite AI tools and resources
+          in one place.
+        </p>
+      </div>
+
+
+      <div class="card">
+        <h3>📋 Templates</h3>
+
+        <p>
+          Store marketing templates, ad ideas and
+          business resources.
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- Process -->
+  <section class="section" id="process">
+
+    <h2>How We Work</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <h3>01. Discover</h3>
+
+        <p>
+          Understand the business and identify
+          opportunities for AI.
+        </p>
+      </div>
+
+
+      <div class="card">
+        <h3>02. Build</h3>
+
+        <p>
+          Build websites, AI solutions and
+          automated workflows.
+        </p>
+      </div>
+
+
+      <div class="card">
+        <h3>03. Launch</h3>
+
+        <p>
+          Launch the solution and help the
+          business reach customers.
+        </p>
+      </div>
+
+
+      <div class="card">
+        <h3>04. Grow</h3>
+
+        <p>
+          Analyze results and continuously
+          improve the system.
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- Contact -->
+  <section class="section contact" id="contact">
+
+    <h2>Start Your AI Journey</h2>
+
+    <p style="color:#aaa; margin-bottom:20px;">
+      Tell us about your business and how AI can help.
+    </p>
+
+    <input type="text" placeholder="Your Name">
+
+    <br>
+
+    <input type="email" placeholder="Your Email">
+
+    <br>
+
+    <textarea placeholder="Tell us about your business"></textarea>
+
+    <br>
+
+    <button class="btn">
+      Send Message
+    </button>
+
+  </section>
+
+
+  <!-- Footer -->
+  <footer>
+
+    © 2026 AI Vault | AI Agency & Automation
+
+  </footer>
+
+</body>
+</html>
