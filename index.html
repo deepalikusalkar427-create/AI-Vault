@@ -344,31 +344,454 @@
       Tell us about your business and how AI can help.
     </p>
 
-    <input type="text" placeholder="Your Name">
+    <title>AI Vault</title>
 
-    <br>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-    <input type="email" placeholder="Your Email">
+body {
+    font-family: Arial, sans-serif;
+    background: #08070d;
+    color: white;
+}
 
-    <br>
+/* HERO SECTION */
+.ai-vault-hero {
+    min-height: 90vh;
+    padding: 100px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    background:
+        radial-gradient(circle at 20% 40%, rgba(150, 100, 255, 0.15), transparent 35%),
+        #08070d;
+}
 
-    <textarea placeholder="Tell us about your business"></textarea>
+/* LEFT SIDE */
+.hero-content {
+    max-width: 650px;
+}
 
-    <br>
+.hero-content h1 {
+    font-size: clamp(45px, 7vw, 85px);
+    line-height: 0.95;
+    font-weight: 800;
+    letter-spacing: -3px;
+}
 
-    <button class="btn">
-      Send Message
+.hero-content h1 span {
+    color: #b9a0ff;
+}
+
+.hero-content h1 .pink {
+    color: #ff6fae;
+}
+
+.hero-content p {
+    margin-top: 30px;
+    font-size: 18px;
+    line-height: 1.7;
+    color: #d5d0df;
+    max-width: 600px;
+}
+
+/* BUTTONS */
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 35px;
+    flex-wrap: wrap;
+}
+
+.btn-primary,
+.btn-secondary {
+    padding: 17px 28px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #a98cff, #e89aff);
+    color: #120d1c;
+}
+
+.btn-secondary {
+    border: 1px solid #8f7abf;
+    color: white;
+}
+
+.btn-primary:hover,
+.btn-secondary:hover {
+    transform: translateY(-3px);
+}
+
+/* PRICE TEXT */
+.price-info {
+    margin-top: 18px;
+    color: #aaa3b8;
+}
+
+.price-info strong {
+    color: #c8b6ff;
+}
+
+/* VAULT CARD */
+.vault-card {
+    width: 100%;
+    max-width: 480px;
+    padding: 35px;
+    border-radius: 25px;
+    background: rgba(30, 25, 42, 0.85);
+    border: 1px solid rgba(190, 160, 255, 0.3);
+    box-shadow: 0 20px 70px rgba(120, 80, 255, 0.15);
+}
+
+.vault-card h3 {
+    text-align: center;
+    font-size: 14px;
+    letter-spacing: 3px;
+    color: #c9b8ff;
+    margin-bottom: 25px;
+}
+
+.vault-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.12);
+}
+
+.vault-item span {
+    color: #ddd7e8;
+}
+
+.vault-item strong {
+    color: #d0bdff;
+    font-size: 21px;
+}
+
+.vault-item .highlight {
+    color: #ff75b5;
+}
+
+/* WHAT YOU GET */
+.what-you-get {
+    padding: 100px 8%;
+    background: #0d0b14;
+    text-align: center;
+}
+
+.what-you-get h2 {
+    font-size: 45px;
+    margin-bottom: 50px;
+}
+
+.what-you-get h2 span {
+    color: #b9a0ff;
+}
+
+.offer-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.offer-card {
+    padding: 35px 20px;
+    background: #171322;
+    border: 1px solid rgba(190, 160, 255, 0.2);
+    border-radius: 18px;
+    transition: 0.3s;
+}
+
+.offer-card:hover {
+    transform: translateY(-8px);
+    border-color: #b9a0ff;
+}
+
+.offer-icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.offer-card h3 {
+    color: #d8d0e5;
+    margin-bottom: 12px;
+}
+
+.offer-card strong {
+    font-size: 28px;
+    color: #b9a0ff;
+}
+
+/* MOBILE */
+@media (max-width: 900px) {
+
+    .ai-vault-hero {
+        flex-direction: column;
+        padding: 70px 6%;
+        text-align: center;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-content p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .offer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+
+    .hero-content h1 {
+        font-size: 48px;
+    }
+
+    .vault-card {
+        padding: 25px;
+    }
+
+    .offer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .what-you-get h2 {
+        font-size: 35px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- AI VAULT HERO -->
+<section class="ai-vault-hero">
+
+    <div class="hero-content">
+
+        <h1>
+            BUILD YOUR<br>
+            <span>AI AGENCY</span><br>
+            <span class="pink">IN ONE WEEKEND</span>
+        </h1>
+
+        <p>
+            The complete done-for-you system — 14 GPT agents,
+            10,000+ automation workflows, 100 crore lead database,
+            and a plug-and-play sales funnel.
+            No experience needed.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#contact" class="btn-primary">
+                🔒 Get Instant Access — ₹997
+            </a>
+
+            <a href="#system" class="btn-secondary">
+                See the system →
+            </a>
+
+        </div>
+
+        <div class="price-info">
+            One-time payment ·
+            <s>₹4,999</s> →
+            <strong>₹997 today</strong>
+            · Save ₹4,000 · Lifetime access
+        </div>
+
+    </div>
+
+
+    <!-- WHAT YOU GET CARD -->
+    <div class="vault-card" id="system">
+
+        <h3>WHAT YOU GET — INSTANT ACCESS</h3>
+
+        <div class="vault-item">
+            <span>GPT Agents</span>
+            <strong class="highlight">14</strong>
+        </div>
+
+        <div class="vault-item">
+            <span>n8n Workflows</span>
+            <strong>10,000+</strong>
+        </div>
+
+        <div class="vault-item">
+            <span>Content Assets</span>
+            <strong>30,000+</strong>
+        </div>
+
+        <div class="vault-item">
+            <span>Lead Database</span>
+            <strong>100 Crore</strong>
+        </div>
+
+        <div class="vault-item">
+            <span>Total Vault Value</span>
+            <strong>₹1,28,000</strong>
+        </div>
+    <p class="secure">
+      Secure Payment • UPI • Cards • Net Banking
+    </p>
+
+<!-- PAYMENT BUTTON -->
+<button class="pay-btn" onclick="openPayment()">
+  🔒 Get Instant Access — ₹997
+</button>
+
+<!-- PAYMENT POPUP -->
+<div id="paymentPopup" class="popup">
+  <div class="payment-box">
+
+    <span class="close" onclick="closePayment()">×</span>
+
+    <h2>Payment Details</h2>
+    <p class="amount">Amount: <strong>₹997</strong></p>
+
+    <label>Email</label>
+    <input type="email" id="email" placeholder="Enter your email">
+
+    <label>Phone</label>
+    <input type="tel" id="phone" placeholder="+91 Enter phone number">
+
+    <button onclick="startPayment()">
+      🔒 Pay ₹997
     </button>
 
-  </section>
+    <p class="secure">
+      Secure Payment • UPI • Cards • Net Banking
+    </p>
 
+  </div>
+</div>
 
-  <!-- Footer -->
-  <footer>
+<style>
+.pay-btn {
+  padding: 18px 35px;
+  border: none;
+  border-radius: 12px;
+  background: #c9b6ff;
+  color: #111;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
 
-    © 2026 AI Vault | AI Agency & Automation
+.popup {
+  display: none;
+  position: fixed;
+  z-index: 9999;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.8);
+  align-items: center;
+  justify-content: center;
+}
 
-  </footer>
+.payment-box {
+  position: relative;
+  width: 90%;
+  max-width: 450px;
+  background: #12101b;
+  color: white;
+  padding: 35px;
+  border-radius: 20px;
+  border: 1px solid #4a4165;
+  box-shadow: 0 0 40px rgba(201,182,255,0.2);
+}
 
-</body>
-</html>
+.payment-box h2 {
+  color: #c9b6ff;
+  margin-bottom: 20px;
+}
+
+.amount {
+  font-size: 20px;
+  margin-bottom: 25px;
+}
+
+.payment-box label {
+  display: block;
+  margin: 12px 0 7px;
+}
+
+.payment-box input {
+  width: 100%;
+  padding: 14px;
+  background: #211d2d;
+  color: white;
+  border: 1px solid #4a4165;
+  border-radius: 8px;
+}
+
+.payment-box button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 15px;
+  background: #c9b6ff;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.close {
+  position: absolute;
+  right: 20px;
+  top: 10px;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+.secure {
+  text-align: center;
+  color: #aaa;
+  font-size: 13px;
+  margin-top: 15px;
+}
+</style>
+
+<script>
+function openPayment() {
+  document.getElementById("paymentPopup").style.display = "flex";
+}
+
+function closePayment() {
+  document.getElementById("paymentPopup").style.display = "none";
+}
+
+function startPayment() {
+  const email = document.getElementById("email").value;
+  const phone = document.getElementById("phone").value;
+
+  if (email === "" || phone === "") {
+    alert("Please enter your email and phone number.");
+    return;
+  }
+
+  alert("Payment gateway will open here.");
+}
+</script>
