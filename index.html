@@ -1,797 +1,841 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>AI Vault | AI Agency</title>
-
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      font-family: Arial, sans-serif;
-    }
-
-    body {
-      background: #080808;
-      color: white;
-    }
-
-    /* Navigation */
-    nav {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 20px 8%;
-      border-bottom: 1px solid #222;
-    }
-
-    .logo {
-      font-size: 25px;
-      font-weight: bold;
-    }
-
-    .logo span {
-      color: #8b5cf6;
-    }
-
-    nav a {
-      color: #ccc;
-      text-decoration: none;
-      margin-left: 25px;
-    }
-
-    /* Hero */
-    .hero {
-      text-align: center;
-      padding: 100px 20px;
-    }
-
-    .hero h1 {
-      font-size: 60px;
-      max-width: 850px;
-      margin: auto;
-    }
-
-    .hero h1 span {
-      color: #8b5cf6;
-    }
-
-    .hero p {
-      color: #aaa;
-      font-size: 20px;
-      max-width: 650px;
-      margin: 25px auto;
-      line-height: 1.6;
-    }
-
-    .btn {
-      display: inline-block;
-      background: #7c3aed;
-      color: white;
-      padding: 15px 30px;
-      border-radius: 10px;
-      text-decoration: none;
-      margin-top: 15px;
-    }
-
-    /* Sections */
-    .section {
-      padding: 80px 8%;
-      text-align: center;
-    }
-
-    .section h2 {
-      font-size: 40px;
-      margin-bottom: 40px;
-    }
-
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 20px;
-    }
-
-    .card {
-      background: #111;
-      border: 1px solid #252525;
-      padding: 30px;
-      border-radius: 15px;
-      text-align: left;
-    }
-
-    .card h3 {
-      color: #a78bfa;
-      margin-bottom: 15px;
-    }
-
-    .card p {
-      color: #999;
-      line-height: 1.6;
-    }
-
-    /* AI Vault */
-    .vault {
-      background: #0e0e0e;
-    }
-
-    /* Contact */
-    .contact {
-      text-align: center;
-    }
-
-    .contact input,
-    .contact textarea {
-      width: 100%;
-      max-width: 600px;
-      padding: 15px;
-      margin: 10px;
-      background: #111;
-      color: white;
-      border: 1px solid #333;
-      border-radius: 8px;
-    }
-
-    .contact textarea {
-      height: 120px;
-    }
-
-    footer {
-      text-align: center;
-      padding: 30px;
-      color: #777;
-      border-top: 1px solid #222;
-    }
-
-    @media (max-width: 600px) {
-      .hero h1 {
-        font-size: 40px;
-      }
-
-      nav a {
-        display: none;
-      }
-    }
-  </style>
-</head>
-
-<body>
-
-  <!-- Navigation -->
-  <nav>
-    <div class="logo">AI<span>Vault</span></div>
-
-    <div>
-      <a href="#services">Services</a>
-      <a href="#vault">AI Vault</a>
-      <a href="#process">Process</a>
-      <a href="#contact">Contact</a>
-    </div>
-  </nav>
-
-
-  <!-- Hero Section -->
-  <section class="hero">
-
-    <h1>
-      Grow Your Business With
-      <span>AI</span>
-    </h1>
-
-    <p>
-      We help businesses build websites, automate marketing,
-      create AI-powered solutions and grow globally.
-    </p>
-
-    <a href="#services" class="btn">
-      Explore Our Services
-    </a>
-
-  </section>
-
-
-  <!-- Services -->
-  <section class="section" id="services">
-
-    <h2>Our AI Services</h2>
-
-    <div class="cards">
-
-      <div class="card">
-        <h3>🤖 AI Websites</h3>
-
-        <p>
-          We create modern websites and digital experiences
-          for businesses using AI-powered technology.
-        </p>
-      </div>  
-      
-
-      <div class="card">
-        <h3>📢 AI Advertising</h3>
-
-        <p>
-          Create advertising ideas, campaigns and marketing
-          content with AI-assisted workflows.
-        </p>
-      </div>
-
-
-      <div class="card">
-        <h3>⚡ Automation</h3>
-
-        <p>
-          Automate repetitive business tasks and improve
-          productivity with smart workflows.
-        </p>
-      </div>
-
-
-      <div class="card">
-        <h3>📈 AI Marketing</h3>
-
-        <p>
-          Help businesses create content and develop
-          digital marketing strategies.
-        </p>
-      </div>
-
-    </div>
-
-  </section>
-
-
-  <!-- AI Vault -->
-  <section class="section vault" id="vault">
-
-    <h2>🔐 AI Vault</h2>
-
-    <div class="cards">
-
-      <div class="card">
-        <h3>🧠 AI Prompts</h3>
-
-        <p>
-          Store useful AI prompts for business,
-          marketing and content creation.
-        </p>
-      </div>
-
-
-      <div class="card">
-        <h3>🛠️ AI Tools</h3>
-
-        <p>
-          Organize your favorite AI tools and resources
-          in one place.
-        </p>
-      </div>
-
-
-      <div class="card">
-        <h3>📋 Templates</h3>
-
-        <p>
-          Store marketing templates, ad ideas and
-          business resources.
-        </p>
-      </div>
-
-    </div>
-
-  </section>
-
-
-  <!-- Process -->
-  <section class="section" id="process">
-
-    <h2>How We Work</h2>
-
-    <div class="cards">
-
-      <div class="card">
-        <h3>01. Discover</h3>
-
-        <p>
-          Understand the business and identify
-          opportunities for AI.
-        </p>
-      </div>
-
-
-      <div class="card">
-        <h3>02. Build</h3>
-
-        <p>
-          Build websites, AI solutions and
-          automated workflows.
-        </p>
-      </div>
-
-
-      <div class="card">
-        <h3>03. Launch</h3>
-
-        <p>
-          Launch the solution and help the
-          business reach customers.
-        </p>
-      </div>
-
-
-      <div class="card">
-        <h3>04. Grow</h3>
-
-        <p>
-          Analyze results and continuously
-          improve the system.
-        </p>
-      </div>
-
-    </div>
-
-  </section>
-
-
-  <!-- Contact -->
-  <section class="section contact" id="contact">
-
-    <h2>Start Your AI Journey</h2>
-
-    <p style="color:#aaa; margin-bottom:20px;">
-      Tell us about your business and how AI can help.
-    </p>
-
-    <title>AI Vault</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>STAYORA | Premium Boys Hostel</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 
 <style>
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+:root {
+  --black: #11110f;
+  --gold: #d1ad70;
+  --cream: #f5f1e8;
+  --gray: #aaa69e;
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background: #08070d;
-    color: white;
+  background: var(--black);
+  color: white;
+  font-family: 'DM Sans', sans-serif;
 }
 
-/* HERO SECTION */
-.ai-vault-hero {
-    min-height: 90vh;
-    padding: 100px 8%;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 60px;
-    background:
-        radial-gradient(circle at 20% 40%, rgba(150, 100, 255, 0.15), transparent 35%),
-        #08070d;
+a {
+  color: inherit;
+  text-decoration: none;
 }
 
-/* LEFT SIDE */
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+header {
+  height: 82px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: absolute;
+  width: 100%;
+  top: 0;
+  z-index: 10;
+  background: #11110fdc;
+  border-bottom: 1px solid #ffffff18;
+}
+
+.logo {
+  color: var(--gold);
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+nav {
+  display: flex;
+  gap: 28px;
+  align-items: center;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+.nav-btn, .gold-btn {
+  background: var(--gold);
+  color: #111;
+  padding: 14px 22px;
+  font-weight: 700;
+  font-size: 12px;
+  border: none;
+  display: inline-block;
+}
+
+.menu-toggle {
+  display: none;
+  color: var(--gold);
+  font-size: 27px;
+  background: none;
+  border: none;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 720px;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 130px 9% 60px;
+  background:
+    linear-gradient(90deg, #11110ff5 0%, #11110f9c 52%, #11110f20 100%),
+    url('https://images.unsplash.com/photo-1555854877-bab0e564b8d5?w=1800&q=85')
+    center/cover;
+}
+
 .hero-content {
-    max-width: 650px;
+  max-width: 680px;
 }
 
-.hero-content h1 {
-    font-size: clamp(45px, 7vw, 85px);
-    line-height: 0.95;
-    font-weight: 800;
-    letter-spacing: -3px;
+.eyebrow {
+  color: var(--gold);
+  font-size: 11px;
+  letter-spacing: 4px;
+  margin-bottom: 25px;
 }
 
-.hero-content h1 span {
-    color: #b9a0ff;
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(52px, 7vw, 88px);
+  line-height: 1.08;
+  margin-bottom: 25px;
 }
 
-.hero-content h1 .pink {
-    color: #ff6fae;
+.hero h1 span {
+  color: var(--gold);
 }
 
-.hero-content p {
-    margin-top: 30px;
-    font-size: 18px;
-    line-height: 1.7;
-    color: #d5d0df;
-    max-width: 600px;
+.hero p {
+  color: #d0ccc4;
+  max-width: 480px;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 35px;
 }
 
-/* BUTTONS */
-.hero-buttons {
-    display: flex;
-    gap: 15px;
-    margin-top: 35px;
-    flex-wrap: wrap;
+.outline-btn {
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  padding: 14px 22px;
+  display: inline-block;
+  margin-left: 12px;
+  font-size: 12px;
 }
 
-.btn-primary,
-.btn-secondary {
-    padding: 17px 28px;
-    border-radius: 10px;
-    text-decoration: none;
-    font-weight: bold;
-    display: inline-block;
-    transition: 0.3s;
+/* COMMON */
+
+section {
+  padding: 100px 8%;
 }
 
-.btn-primary {
-    background: linear-gradient(135deg, #a98cff, #e89aff);
-    color: #120d1c;
+.heading {
+  text-align: center;
+  margin-bottom: 55px;
 }
 
-.btn-secondary {
-    border: 1px solid #8f7abf;
-    color: white;
+.heading h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(35px, 5vw, 55px);
+  margin: 12px 0;
 }
 
-.btn-primary:hover,
-.btn-secondary:hover {
-    transform: translateY(-3px);
+.heading p {
+  color: var(--gray);
+  font-size: 14px;
 }
 
-/* PRICE TEXT */
-.price-info {
-    margin-top: 18px;
-    color: #aaa3b8;
+.line {
+  width: 55px;
+  height: 2px;
+  background: var(--gold);
+  margin: 20px auto;
 }
 
-.price-info strong {
-    color: #c8b6ff;
+/* FEATURES */
+
+.features {
+  background: var(--cream);
+  color: var(--black);
 }
 
-/* VAULT CARD */
-.vault-card {
+.features .heading p {
+  color: #777;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.feature-card {
+  background: #fff;
+  padding: 35px 25px;
+  border: 1px solid #e4d7c1;
+  transition: .3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-7px);
+}
+
+.feature-icon {
+  font-size: 30px;
+}
+
+.feature-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+  margin: 18px 0 10px;
+}
+
+.feature-card p {
+  color: #777;
+  line-height: 1.8;
+  font-size: 13px;
+}
+
+/* ROOMS */
+
+.room-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.room-card {
+  background: #1c1b18;
+  border: 1px solid #ffffff18;
+  overflow: hidden;
+}
+
+.room-card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  transition: .4s;
+}
+
+.room-card:hover img {
+  transform: scale(1.04);
+}
+
+.room-content {
+  padding: 25px;
+}
+
+.room-content h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 27px;
+  margin-bottom: 10px;
+}
+
+.room-content p {
+  color: var(--gray);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.room-price {
+  color: var(--gold);
+  font-weight: 700;
+  font-size: 20px;
+  margin: 20px 0;
+}
+
+.room-price small {
+  font-size: 12px;
+  color: var(--gray);
+  font-weight: 400;
+}
+
+.room-content a {
+  display: block;
+  padding: 13px;
+  text-align: center;
+  background: var(--gold);
+  color: #111;
+  font-weight: 700;
+  font-size: 12px;
+}
+
+/* GALLERY */
+
+.gallery {
+  background: #1b1a17;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  transition: .4s;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.03);
+}
+
+/* ABOUT */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 55px;
+  align-items: center;
+}
+
+.about-grid img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+}
+
+.about-text h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 45px;
+  margin: 15px 0 20px;
+}
+
+.about-text p {
+  color: var(--gray);
+  font-size: 14px;
+  line-height: 2;
+  margin-bottom: 20px;
+}
+
+/* BOOKING */
+
+.booking {
+  background: var(--cream);
+  color: var(--black);
+}
+
+.booking-box {
+  max-width: 780px;
+  margin: auto;
+  background: white;
+  padding: 40px;
+  border: 1px solid #d7c7a8;
+}
+
+.booking-box .heading p {
+  color: #777;
+}
+
+.booking-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.form-group.full {
+  grid-column: 1 / -1;
+}
+
+.form-group label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 14px;
+  border: 1px solid #ddd5c8;
+  font-family: inherit;
+  font-size: 13px;
+  width: 100%;
+}
+
+.booking-form button {
+  grid-column: 1 / -1;
+  background: var(--black);
+  color: var(--gold);
+  padding: 17px;
+  border: none;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* CONTACT */
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px;
+  align-items: center;
+}
+
+.contact-text h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 45px;
+  margin: 15px 0 25px;
+}
+
+.contact-text p {
+  color: var(--gray);
+  font-size: 14px;
+  line-height: 2;
+  margin-bottom: 18px;
+}
+
+.contact-text strong {
+  color: var(--gold);
+}
+
+.map iframe {
+  width: 100%;
+  height: 350px;
+  border: 0;
+}
+
+footer {
+  text-align: center;
+  background: #080807;
+  padding: 40px 8%;
+  color: var(--gray);
+  font-size: 12px;
+  line-height: 2.2;
+}
+
+footer span {
+  color: var(--gold);
+}
+
+@media(max-width: 850px) {
+  nav {
+    display: none;
+    position: absolute;
+    top: 82px;
+    left: 0;
     width: 100%;
-    max-width: 480px;
-    padding: 35px;
-    border-radius: 25px;
-    background: rgba(30, 25, 42, 0.85);
-    border: 1px solid rgba(190, 160, 255, 0.3);
-    box-shadow: 0 20px 70px rgba(120, 80, 255, 0.15);
-}
+    padding: 30px;
+    background: var(--black);
+    flex-direction: column;
+  }
 
-.vault-card h3 {
-    text-align: center;
-    font-size: 14px;
-    letter-spacing: 3px;
-    color: #c9b8ff;
-    margin-bottom: 25px;
-}
-
-.vault-item {
+  nav.active {
     display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 18px 0;
-    border-bottom: 1px solid rgba(255,255,255,0.12);
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .feature-grid,
+  .room-grid,
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
-.vault-item span {
-    color: #ddd7e8;
-}
+@media(max-width: 550px) {
+  header {
+    padding: 0 5%;
+  }
 
-.vault-item strong {
-    color: #d0bdff;
-    font-size: 21px;
-}
+  .logo {
+    font-size: 22px;
+  }
 
-.vault-item .highlight {
-    color: #ff75b5;
-}
+  section {
+    padding: 70px 6%;
+  }
 
-/* WHAT YOU GET */
-.what-you-get {
-    padding: 100px 8%;
-    background: #0d0b14;
-    text-align: center;
-}
+  .hero {
+    min-height: 690px;
+    padding: 120px 7% 50px;
+    background-position: 60% center;
+  }
 
-.what-you-get h2 {
-    font-size: 45px;
-    margin-bottom: 50px;
-}
+  .feature-grid,
+  .room-grid,
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
 
-.what-you-get h2 span {
-    color: #b9a0ff;
-}
+  .booking-box {
+    padding: 25px 17px;
+  }
 
-.offer-grid {
-    max-width: 1100px;
-    margin: auto;
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 20px;
-}
+  .booking-form {
+    grid-template-columns: 1fr;
+  }
 
-.offer-card {
-    padding: 35px 20px;
-    background: #171322;
-    border: 1px solid rgba(190, 160, 255, 0.2);
-    border-radius: 18px;
-    transition: 0.3s;
-}
+  .form-group.full,
+  .booking-form button {
+    grid-column: auto;
+  }
 
-.offer-card:hover {
-    transform: translateY(-8px);
-    border-color: #b9a0ff;
-}
-
-.offer-icon {
-    font-size: 35px;
-    margin-bottom: 15px;
-}
-
-.offer-card h3 {
-    color: #d8d0e5;
-    margin-bottom: 12px;
-}
-
-.offer-card strong {
-    font-size: 28px;
-    color: #b9a0ff;
-}
-
-/* MOBILE */
-@media (max-width: 900px) {
-
-    .ai-vault-hero {
-        flex-direction: column;
-        padding: 70px 6%;
-        text-align: center;
-    }
-
-    .hero-buttons {
-        justify-content: center;
-    }
-
-    .hero-content p {
-        margin-left: auto;
-        margin-right: auto;
-    }
-
-    .offer-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-@media (max-width: 600px) {
-
-    .hero-content h1 {
-        font-size: 48px;
-    }
-
-    .vault-card {
-        padding: 25px;
-    }
-
-    .offer-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .what-you-get h2 {
-        font-size: 35px;
-    }
+  .outline-btn {
+    margin: 15px 0 0;
+  }
 }
 </style>
 </head>
 
 <body>
 
-<!-- AI VAULT HERO -->
-<section class="ai-vault-hero">
+<header>
+  <a href="#" class="logo">STAYORA</a>
+  <button class="menu-toggle" onclick="toggleMenu()">☰</button>
 
-    <div class="hero-content">
+  <nav id="nav">
+    <a href="#home">Home</a>
+    <a href="#facilities">Facilities</a>
+    <a href="#rooms">Rooms</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <a href="#booking" class="nav-btn">ENQUIRE NOW</a>
+  </nav>
+</header>
 
-        <h1>
-            BUILD YOUR<br>
-            <span>AI AGENCY</span><br>
-            <span class="pink">IN ONE WEEKEND</span>
-        </h1>
+<!-- HERO -->
 
-        <p>
-            The complete done-for-you system — 14 GPT agents,
-            10,000+ automation workflows, 100 crore lead database,
-            and a plug-and-play sales funnel.
-            No experience needed.
-        </p>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="eyebrow">WELCOME TO STAYORA</div>
 
-        <div class="hero-buttons">
+    <h1>Your Comfort.<br>Your Space.<br><span>Your Second Home.</span></h1>
 
-            <a href="#contact" class="btn-primary">
-                🔒 Get Instant Access — ₹997
-            </a>
+    <p>
+      Experience comfortable and secure hostel living.
+      Enjoy modern rooms, excellent facilities and
+      a welcoming environment for students and professionals.
+    </p>
 
-            <a href="#system" class="btn-secondary">
-                See the system →
-            </a>
+    <a href="#rooms" class="gold-btn">EXPLORE OUR ROOMS</a>
+    <a href="#booking" class="outline-btn">BOOK YOUR STAY</a>
+  </div>
+</section>
 
-        </div>
+<!-- FACILITIES -->
 
-        <div class="price-info">
-            One-time payment ·
-            <s>₹4,999</s> →
-            <strong>₹997 today</strong>
-            · Save ₹4,000 · Lifetime access
-        </div>
+<section class="features" id="facilities">
+  <div class="heading">
+    <div class="eyebrow">LIVE BETTER EVERY DAY</div>
+    <h2>Our Facilities</h2>
+    <div class="line"></div>
+    <p>Everything you need for a comfortable stay.</p>
+  </div>
 
+  <div class="feature-grid">
+
+    <div class="feature-card">
+      <div class="feature-icon">📶</div>
+      <h3>High-Speed Wi-Fi</h3>
+      <p>Stay connected with reliable internet access.</p>
     </div>
 
+    <div class="feature-card">
+      <div class="feature-icon">❄️</div>
+      <h3>Air Conditioning</h3>
+      <p>Comfortable rooms with AC options.</p>
+    </div>
 
-    <!-- WHAT YOU GET CARD -->
-    <div class="vault-card" id="system">
+    <div class="feature-card">
+      <div class="feature-icon">🍽️</div>
+      <h3>Healthy Food</h3>
+      <p>Food and dining facilities for residents.</p>
+    </div>
 
-        <h3>WHAT YOU GET — INSTANT ACCESS</h3>
+    <div class="feature-card">
+      <div class="feature-icon">📹</div>
+      <h3>CCTV Security</h3>
+      <p>Security monitoring in common areas.</p>
+    </div>
 
-        <div class="vault-item">
-            <span>GPT Agents</span>
-            <strong class="highlight">14</strong>
-        </div>
+    <div class="feature-card">
+      <div class="feature-icon">🧺</div>
+      <h3>Laundry</h3>
+      <p>Convenient laundry facilities.</p>
+    </div>
 
-        <div class="vault-item">
-            <span>n8n Workflows</span>
-            <strong>10,000+</strong>
-        </div>
-
-        <div class="vault-item">
-            <span>Content Assets</span>
-            <strong>30,000+</strong>
-        </div>
-
-        <div class="vault-item">
-            <span>Lead Database</span>
-            <strong>100 Crore</strong>
-        </div>
-
-        <div class="vault-item">
-            <span>Total Vault Value</span>
-            <strong>₹1,28,000</strong>
-        </div>
-    <p class="secure">
-      Secure Payment • UPI • Cards • Net Banking
-    </p>
-
-<!-- PAYMENT BUTTON -->
-<button class="pay-btn" onclick="openPayment()">
-  🔒 Get Instant Access — ₹997
-</button>
-
-<!-- PAYMENT POPUP -->
-<div id="paymentPopup" class="popup">
-  <div class="payment-box">
-
-    <span class="close" onclick="closePayment()">×</span>
-
-    <h2>Payment Details</h2>
-    <p class="amount">Amount: <strong>₹997</strong></p>
-
-    <label>Email</label>
-    <input type="email" id="email" placeholder="Enter your email">
-
-    <label>Phone</label>
-    <input type="tel" id="phone" placeholder="+91 Enter phone number">
-
-    <button onclick="startPayment()">
-      🔒 Pay ₹997
-    </button>
-
-    <p class="secure">
-      Secure Payment • UPI • Cards • Net Banking
-    </p>
+    <div class="feature-card">
+      <div class="feature-icon">🚗</div>
+      <h3>Parking</h3>
+      <p>Parking facilities for residents.</p>
+    </div>
 
   </div>
-</div>
+</section>
 
-<style>
-.pay-btn {
-  padding: 18px 35px;
-  border: none;
-  border-radius: 12px;
-  background: #c9b6ff;
-  color: #111;
-  font-size: 18px;
-  font-weight: bold;
-  cursor: pointer;
-}
+<!-- ROOMS -->
 
-.popup {
-  display: none;
-  position: fixed;
-  z-index: 9999;
-  left: 0;
-  top: 0;
-  width: 100%;
-  height: 100%;
-  background: rgba(0,0,0,0.8);
-  align-items: center;
-  justify-content: center;
-}
+<section id="rooms">
+  <div class="heading">
+    <div class="eyebrow">FIND YOUR PERFECT SPACE</div>
+    <h2>Our Room Options</h2>
+    <div class="line"></div>
+    <p>Choose a room that fits your comfort and budget.</p>
+  </div>
 
-.payment-box {
-  position: relative;
-  width: 90%;
-  max-width: 450px;
-  background: #12101b;
-  color: white;
-  padding: 35px;
-  border-radius: 20px;
-  border: 1px solid #4a4165;
-  box-shadow: 0 0 40px rgba(201,182,255,0.2);
-}
+  <div class="room-grid">
 
-.payment-box h2 {
-  color: #c9b6ff;
-  margin-bottom: 20px;
-}
+    <div class="room-card">
+      <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=900" alt="Single sharing room">
+      <div class="room-content">
+        <h3>Single Sharing</h3>
+        <p>Private room with personal space and comfort.</p>
+        <div class="room-price">₹12,000 <small>/ month</small></div>
+        <a href="#booking">ENQUIRE NOW</a>
+      </div>
+    </div>
 
-.amount {
-  font-size: 20px;
-  margin-bottom: 25px;
-}
+    <div class="room-card">
+      <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=900" alt="Double sharing room">
+      <div class="room-content">
+        <h3>Double Sharing</h3>
+        <p>Comfortable shared accommodation for two.</p>
+        <div class="room-price">₹8,000 <small>/ person / month</small></div>
+        <a href="#booking">ENQUIRE NOW</a>
+      </div>
+    </div>
 
-.payment-box label {
-  display: block;
-  margin: 12px 0 7px;
-}
+    <div class="room-card">
+      <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=900" alt="Triple sharing room">
+      <div class="room-content">
+        <h3>Triple Sharing</h3>
+        <p>Affordable shared room with essential amenities.</p>
+        <div class="room-price">₹6,000 <small>/ person / month</small></div>
+        <a href="#booking">ENQUIRE NOW</a>
+      </div>
+    </div>
 
-.payment-box input {
-  width: 100%;
-  padding: 14px;
-  background: #211d2d;
-  color: white;
-  border: 1px solid #4a4165;
-  border-radius: 8px;
-}
+  </div>
+</section>
 
-.payment-box button {
-  width: 100%;
-  margin-top: 20px;
-  padding: 15px;
-  background: #c9b6ff;
-  border: none;
-  border-radius: 10px;
-  font-size: 18px;
-  font-weight: bold;
-  cursor: pointer;
-}
+<!-- GALLERY -->
 
-.close {
-  position: absolute;
-  right: 20px;
-  top: 10px;
-  font-size: 30px;
-  cursor: pointer;
-}
+<section class="gallery" id="gallery">
+  <div class="heading">
+    <div class="eyebrow">TAKE A LOOK INSIDE</div>
+    <h2>Our Hostel Gallery</h2>
+    <div class="line"></div>
+    <p>A glimpse of comfortable hostel living.</p>
+  </div>
 
-.secure {
-  text-align: center;
-  color: #aaa;
-  font-size: 13px;
-  margin-top: 15px;
-}
-</style>
+  <div class="gallery-grid">
+    <img src="https://images.unsplash.com/photo-1555854877-bab0e564b8d5?w=800" alt="Hostel room">
+    <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800" alt="Bedroom">
+    <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=800" alt="Modern room">
+    <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800" alt="Hostel bedroom">
+    <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800" alt="Building">
+    <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800" alt="Common area">
+  </div>
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+  <div class="about-grid">
+    <img src="https://images.unsplash.com/photo-1555854877-bab0e564b8d5?w=1000" alt="Comfortable accommodation">
+
+    <div class="about-text">
+      <div class="eyebrow">ABOUT STAYORA</div>
+      <h2>A Place To Call Home</h2>
+      <p>
+        STAYORA is designed to make hostel living
+        comfortable, convenient and welcoming.
+      </p>
+      <p>
+        Whether you are a student or working professional,
+        our goal is to provide a clean and friendly
+        environment where you can focus on your goals.
+      </p>
+      <a href="#booking" class="gold-btn">FIND YOUR ROOM</a>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+
+<section class="booking" id="booking">
+  <div class="booking-box">
+    <div class="heading">
+      <div class="eyebrow">YOUR NEW HOME AWAITS</div>
+      <h2>Room Enquiry</h2>
+      <div class="line"></div>
+      <p>Fill in your details and contact us on WhatsApp.</p>
+    </div>
+
+    <form class="booking-form" id="enquiryForm">
+
+      <div class="form-group">
+        <label>Full Name</label>
+        <input id="name" type="text" placeholder="Your name" required>
+      </div>
+
+      <div class="form-group">
+        <label>Phone Number</label>
+        <input id="phone" type="tel" placeholder="Your phone number" required>
+      </div>
+
+      <div class="form-group">
+        <label>Room Type</label>
+        <select id="room" required>
+          <option value="">Select room</option>
+          <option>Single Sharing</option>
+          <option>Double Sharing</option>
+          <option>Triple Sharing</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Move-in Date</label>
+        <input id="date" type="date" required>
+      </div>
+
+      <div class="form-group full">
+        <label>Message</label>
+        <textarea id="message" rows="4" placeholder="Any questions or requirements?"></textarea>
+      </div>
+
+      <button type="submit">SEND ROOM ENQUIRY →</button>
+
+    </form>
+  </div>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+  <div class="contact-grid">
+
+    <div class="contact-text">
+      <div class="eyebrow">GET IN TOUCH</div>
+      <h2>Let's Find Your Room</h2>
+
+      <p>
+        <strong>ADDRESS</strong><br>
+        Your Hostel Address, Pune, Maharashtra, India
+      </p>
+
+      <p>
+        <strong>PHONE</strong><br>
+        +91 98765 43210
+      </p>
+
+      <p>
+        <strong>EMAIL</strong><br>
+        stayora@example.com
+      </p>
+
+      <p>
+        <strong>OFFICE HOURS</strong><br>
+        Monday – Saturday<br>
+        9:00 AM – 8:00 PM
+      </p>
+
+      <a class="gold-btn" href="https://www.google.com/maps/search/?api=1&query=boys+hostel+Pune" target="_blank">
+        VIEW LOCATION
+      </a>
+    </div>
+
+    <div class="map">
+      <iframe
+        src="https://maps.google.com/maps?q=boys%20hostel%20Pune&t=&z=13&ie=UTF8&iwloc=&output=embed"
+        loading="lazy"
+        title="Hostel location map">
+      </iframe>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <div class="logo">STAYORA</div>
+  <p>Comfort. Community. A Better Stay.</p>
+  <p>© 2026 STAYORA. All Rights Reserved.</p>
+</footer>
 
 <script>
-function openPayment() {
-  document.getElementById("paymentPopup").style.display = "flex";
+function toggleMenu() {
+  document.getElementById("nav").classList.toggle("active");
 }
 
-function closePayment() {
-  document.getElementById("paymentPopup").style.display = "none";
-}
+document.querySelectorAll("#nav a").forEach(link => {
+  link.addEventListener("click", () => {
+    document.getElementById("nav").classList.remove("active");
+  });
+});
 
-function startPayment() {
-  const email = document.getElementById("email").value;
+// Prevent selecting past move-in dates
+const dateField = document.getElementById("date");
+const now = new Date();
+dateField.min = new Date(
+  now.getTime() - now.getTimezoneOffset() * 60000
+).toISOString().split("T")[0];
+
+// WhatsApp enquiry
+document.getElementById("enquiryForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const name = document.getElementById("name").value;
   const phone = document.getElementById("phone").value;
+  const room = document.getElementById("room").value;
+  const date = document.getElementById("date").value;
+  const message = document.getElementById("message").value;
 
-  if (email === "" || phone === "") {
-    alert("Please enter your email and phone number.");
-    return;
-  }
+  const text =
+    "Hello STAYORA! I want to enquire about a room.%0A%0A" +
+    "Name: " + encodeURIComponent(name) + "%0A" +
+    "Phone: " + encodeURIComponent(phone) + "%0A" +
+    "Room: " + encodeURIComponent(room) + "%0A" +
+    "Move-in date: " + encodeURIComponent(date) + "%0A" +
+    "Message: " + encodeURIComponent(message);
 
-  alert("Payment gateway will open here.");
-}
+  // REPLACE WITH YOUR HOSTEL WHATSAPP NUMBER
+  const whatsappNumber = "919876543210";
+
+  window.open(
+    "https://wa.me/" + whatsappNumber + "?text=" + text,
+    "_blank"
+  );
+});
 </script>
+
+</body>
+</html>
